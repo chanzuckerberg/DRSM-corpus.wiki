@@ -7,7 +7,7 @@ The categories that are currently included as targets for the document classific
 * `0.2. Related Diseases` - _a paper where the focus is on relationships between diseases (comorbidity, etc)_
 
 **Clinical Aspects**
-* `1.1. Clinical Characteristics` - _A paper that describes symptoms, signs, or ‘phenotype’ of a disease that would be presented to a physician in a clinic without extensive tests for pathology._
+* `1.1. Clinical Characteristics, Disease Pathology, and Diagnosis` - _Text that describes (A) symptoms, signs, or ‘phenotype’ of a disease; (B) the effects of the disease on patient organs, tissues, or cells; (C) the results of clinical tests that reveal pathology (including biomarkers); (D) research that use this information to figure out a diagnosis._ 
 * `1.2. Quality of Life (QOL)` - _A study describing patient experience or outcomes such as survival times, impact on mobility and other measures used to denote how the disease affects the patient’s quality of life._
 * `1.3. Disease Pathology` - _A paper describing evidence of (A) how disease damages tissues or impairs the function of patients’ bodies in a clinical context. This text may  involve descriptions of clinical tests; (B) Text describing work that concerns the act of diagnosis (i.e., identifying a patients’ disease based on evidence from other sources);  (C) biomarkers for specific molecular signals that signify the presence of a disease._
 * `1.4. Therapeutics in the Clinic` - _A study describing how treatments work in the clinic (but not in a clinical trial)._
