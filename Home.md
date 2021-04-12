@@ -4,6 +4,6 @@ Here we maintain a wiki that describes ongoing work on developing this annotated
 
 ** Key Wiki Pages ** 
 
-1. [Category Model + Restricted Set](Category Model)
-2. [Curation Process Workflow + Criteria](Curation_Process) 
-3. [Machine Learning Experiments + Implementation](Machine_Learning)
+1. [Category Model + Restricted Set](Category-Model)
+2. [Curation Process Workflow + Criteria](Curation-Process) 
+3. [Machine Learning Experiments + Implementation](Machine-Learning)
