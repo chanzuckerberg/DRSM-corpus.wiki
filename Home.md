@@ -14,6 +14,8 @@ We are only interested in primary research papers. Exclude all papers that provi
 ## Prioritize the contribution of the original, scientific work performed in the paper. 
 It is crucial that the label be based on the work that is being reported as performed by the authors, not any background information about the research field in general. Also, a single paper may mention several aspects of their work that overlaps with multiple categories. Please curate the main focus of the research work (i.e., if the authors emphasize a methodology, use one of the method-based tags; if the authors mention a potential application drug target in passing but their work is mainly concerned with mechanism, focus on that).  
 
-# Curation Workflow
+# How the corpus was constructed
 
-![Workflow](https://lucid.app/publicSegments/view/5d0ed198-b03e-4bf0-8a0e-cb313609c5d0/image.jpeg)
+A potentially useful structure to enable our work are PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses, http://www.prisma-statement.org/) workflows. Generally, this approach provides a checklist for researchers performing a systematic review or meta-analysis that unambiguously describes the inclusion and exclusion criteria for papers to be included in the analysis. I emulate elements of PRISMA’s approach to define the volume of papers in our corpus and how those papers are assigned to curators in a workflow with numbers of papers / records to be annotated so that the process is fully transparent and adaptable as needed.  
+
+<img src="https://lucid.app/publicSegments/view/5d0ed198-b03e-4bf0-8a0e-cb313609c5d0/image.jpeg" width="500">
