@@ -1,5 +1,5 @@
 [Home](..)
 * [Categories](Category-Model)
-* [Initial Curation Task](Initial-Curation-Task)
 * [Curation](Curation-Process)
+* [Initial Curation Task](Initial-Curation-Task)
 * [Machine Learning](Machine-Learning)
