@@ -1,9 +1,13 @@
-# Disease Research State Model Wiki
+# Objective
 
-Here we maintain a wiki that describes ongoing work on developing this annotated corpus and the underlying conceptual design that has lead to its creation. This is intended to be a living workbook that permits tracking of our effort over time and is subject to change as we learn and update our approach.  
+This wiki describes the work involved in generating a labelled document-classification dataset based on categories of types of disease research being performed and described in primary research articles. The labelled dataset will serve as a training dataset for classifying papers to describe the ‘state of research’ in the study of a particular disease. 
 
-## Key Wiki Pages
+we will describe:
 
-1. [Category Model + Restricted Set](Category-Model)
-2. [Curation Process Workflow + Criteria](Curation-Process) 
-3. [Machine Learning Experiments + Implementation](Machine-Learning)
+* How the corpus was constructed 
+* All definitions required for the annotation
+* An annotation schema, i.e., the types of mentions to mark up.
+* The general rules that should guide the manual annotation. 
+
+The goal of this work is to develop a categorization of different types of research used to study a given disease. It is important to note that at some level, the aggregated entities found in these papers (describing the biomedical phenomena being studied; the experimental methods being used; the findings of each paper) themselves comprise the features that form the basis of this classification. 
+ 
