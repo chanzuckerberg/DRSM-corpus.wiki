@@ -22,9 +22,9 @@ A potentially useful structure to enable our work are PRISMA (Preferred Reportin
 
 # Concept Definitions
 
-* Disease Research State - A summarization (in some form) of sum total of research work being performed on a specific disease. 
-* Research Categories - Tags for passages of text within papers that conform to described criteria)
-  * General Aspects - Tags for passages denoting general aspects of disease research  
-  * Clinical Aspects - Tags for passages that denote research in a clinical context (i.e.,  involving and surrounding interactions between patients and medical professionals) 
-  * Basic Science Aspects - Tags for passages that denote basic biology research on the underlying  mechanisms of the disease. 
-  * Translational Aspects - Tags for passages that denote translational research where our knowledge about the basic mechanisms into the disease are being used to develop treatments for patients. 
+* **Disease Research State** - A summarization (in some form) of sum total of research work being performed on a specific disease. 
+* **Research Categories** - Tags for passages of text within papers that conform to described criteria)
+  * **General Aspects** - Tags for passages denoting general aspects of disease research  
+  * **Clinical Aspects** - Tags for passages that denote research in a clinical context (i.e.,  involving and surrounding interactions between patients and medical professionals) 
+  * **Basic Science Aspects** - Tags for passages that denote basic biology research on the underlying  mechanisms of the disease. 
+  * **Translational Aspects** - Tags for passages that denote translational research where our knowledge about the basic mechanisms into the disease are being used to develop treatments for patients. 
