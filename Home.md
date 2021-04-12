@@ -19,3 +19,12 @@ It is crucial that the label be based on the work that is being reported as perf
 A potentially useful structure to enable our work are PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses, http://www.prisma-statement.org/) workflows. Generally, this approach provides a checklist for researchers performing a systematic review or meta-analysis that unambiguously describes the inclusion and exclusion criteria for papers to be included in the analysis. I emulate elements of PRISMA’s approach to define the volume of papers in our corpus and how those papers are assigned to curators in a workflow with numbers of papers / records to be annotated so that the process is fully transparent and adaptable as needed.  
 
 <img src="https://lucid.app/publicSegments/view/5d0ed198-b03e-4bf0-8a0e-cb313609c5d0/image.jpeg" width="500">
+
+# Concept Definitions
+
+* Disease Research State - A summarization (in some form) of sum total of research work being performed on a specific disease. 
+* Research Categories - Tags for passages of text within papers that conform to described criteria)
+  * General Aspects - Tags for passages denoting general aspects of disease research  
+  * Clinical Aspects - Tags for passages that denote research in a clinical context (i.e.,  involving and surrounding interactions between patients and medical professionals) 
+  * Basic Science Aspects - Tags for passages that denote basic biology research on the underlying  mechanisms of the disease. 
+  * Translational Aspects - Tags for passages that denote translational research where our knowledge about the basic mechanisms into the disease are being used to develop treatments for patients. 
