@@ -8,11 +8,11 @@ The goal of this work is to develop a categorization of different types of resea
 
 In order to create a high-quality corpus of labelled data, it is essential that entities are annotated consistently. Annotators must take into account the following rules: 
 
-1. **Exclude Review Papers** 
-We are only interested in primary research papers. Exclude all papers that provide general reviews. Note, that some papers may be considered systematic reviews that fall into the ‘Epidemiology’ category, but it is left to the discretion of the curator to identify that. 
+1. **Exclude Review Papers:**   
+ We are only interested in primary research papers. Exclude all papers that provide general reviews. Note, that some papers may be considered systematic reviews that fall into the ‘Epidemiology’ category, but it is left to the discretion of the curator to identify that. 
 
-2. **Prioritize the contribution of the original, scientific work performed in the paper**
-It is crucial that the label be based on the work that is being reported as performed by the authors, not any background information about the research field in general. Also, a single paper may mention several aspects of their work that overlaps with multiple categories. Please curate the main focus of the research work (i.e., if the authors emphasize a methodology, use one of the method-based tags; if the authors mention a potential application drug target in passing but their work is mainly concerned with mechanism, focus on that).  
+2. **Prioritize the contribution of the original, scientific work performed in the paper:**
+ It is crucial that the label be based on the work that is being reported as performed by the authors, not any background information about the research field in general. Also, a single paper may mention several aspects of their work that overlaps with multiple categories. Please curate the main focus of the research work (i.e., if the authors emphasize a methodology, use one of the method-based tags; if the authors mention a potential application drug target in passing but their work is mainly concerned with mechanism, focus on that).  
 
 # How the corpus was constructed
 
