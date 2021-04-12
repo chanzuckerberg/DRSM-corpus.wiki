@@ -16,4 +16,4 @@ We recommend the following procedure when performing curation work using this ap
 
 # Decision Tree Flowchart
 
-<img href="https://lucid.app/publicSegments/view/fcc4e61e-5d79-44d3-8fb5-3e6cd4484a93/image.png" width="500">
+<img href="https://lucid.app/publicSegments/view/6d4c146e-6d08-482c-b92b-5aac61e8d397/image.png" width="500">
