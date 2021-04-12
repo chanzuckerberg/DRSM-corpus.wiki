@@ -15,3 +15,5 @@ We are only interested in primary research papers. Exclude all papers that provi
 It is crucial that the label be based on the work that is being reported as performed by the authors, not any background information about the research field in general. Also, a single paper may mention several aspects of their work that overlaps with multiple categories. Please curate the main focus of the research work (i.e., if the authors emphasize a methodology, use one of the method-based tags; if the authors mention a potential application drug target in passing but their work is mainly concerned with mechanism, focus on that).  
 
 # Curation Workflow
+
+![Workflow](https://lucid.app/publicSegments/view/5d0ed198-b03e-4bf0-8a0e-cb313609c5d0/image.jpeg)
