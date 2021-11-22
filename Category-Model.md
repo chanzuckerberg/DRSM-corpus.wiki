@@ -31,3 +31,4 @@ The categories that are currently included as targets for the document classific
 * `Health Disparities` - Studies that focus on unequal delivery of health care to different populations based on race, gender, or other categories.
 * `Natural Resistance to Disease` - Studies highlighting natural resilience
 * `Prevention` - The majority of rare diseases are genetic and cannot be 'prevented' (in the same way as infectious disease), but this category will be present in many diseases that do not have a genetic etiology. 
+* `Health Care Disparities` - Health care delivery can be uneven based on Race, SES, gender, and other factors. Highlighting these disparities forms an important part of our mission at CZI.   
